@@ -1,11 +1,11 @@
 {
-  "name": "TeaBiz AI - Smart Tea Shop POS",
+  "name": "TeaBiz AI \u2014 Business Management",
   "short_name": "TeaBiz AI",
-  "description": "Offline-first billing and business management for tea shops.",
+  "description": "Offline-ready tea shop POS and business management",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#F6EEE0",
-  "theme_color": "#B8431C",
+  "background_color": "#F5F7FB",
+  "theme_color": "#2563EB",
   "icons": []
 }
